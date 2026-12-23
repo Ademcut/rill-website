@@ -1,0 +1,12 @@
+Fonts in this folder
+
+Fraunces.woff2          Copyright 2020 The Fraunces Project Authors (https://github.com/undercasetype/Fraunces)
+SchibstedGrotesk.woff2  Copyright 2023 The Schibsted-Grotesk Project Authors (https://github.com/schibsted/schibsted-grotesk)
+SplineSansMono.woff2    Copyright 2022 The Spline Sans Mono Project Authors (https://github.com/SorkinType/SplineSansMono)
+
+These fonts are licensed under the SIL Open Font License, Version 1.1.
+The license is available with a FAQ at https://openfontlicense.org
+
+The files are subsets of the original variable fonts: Latin characters only,
+with a reduced weight range. In Fraunces the SOFT and WONK axes are fixed
+at the values the Rill app uses (SOFT 60, WONK 0).
