@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rill: flashcard app for iPhone and Android</title>
+<meta name="description" content="Rill is a flashcard app for iPhone and Android. It brings each card back before you forget it. Free, offline and no account needed.">
+<meta name="theme-color" content="#0c110e">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="preload" href="fonts/Fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/SchibstedGrotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="canonical" href="https://rill.study/index_en.html">
+<link rel="alternate" hreflang="de" href="https://rill.study/">
+<link rel="alternate" hreflang="en" href="https://rill.study/index_en.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rill.study/index_en.html">
+<meta property="og:title" content="Rill: flashcard app for iPhone and Android">
+<meta property="og:description" content="Rill is a flashcard app for iPhone and Android. It brings each card back before you forget it. Free, offline and no account needed.">
+<meta property="og:image" content="https://rill.study/img/icon-1024.png">
+</head>
+<body>
+<a class="skip" href="#inhalt">Skip to content</a>
+<header class="nav"><div class="bar"><a class="mark" href="index_en.html">Rill</a><nav aria-label="Menu"><a href="#ablauf">How it works</a><a href="#karten">Card types</a><a href="#funktionen">Features</a><a href="#hilfe">Help</a></nav><a class="lang" href="index.html" hreflang="de" lang="de" title="Deutsch">DE</a></div></header>
+<main id="inhalt">
+<div class="hero">
+  <div class="wrap">
+    <p class="pill">Coming soon to iPhone and Android</p>
+    <h1>Learning <mark>that sticks.</mark></h1>
+    <p class="lead">Rill is a flashcard app for iPhone and Android. It brings each card back before you forget it.</p>
+    
+    <ul class="facts"><li>Free</li><li>Offline</li><li>No account</li></ul>
+    <div class="stage">
+      <div class="phone left"><img src="img/today_en.jpg" width="640" height="1391" alt=""></div>
+      <div class="demo">
+        <p class="label">Try it ↓</p>
+        <details class="flash">
+          <summary>
+            <img src="img/blackbird.jpg" width="900" height="664" alt="Black songbird with a yellow beak on a green fence">
+            <span class="q">What bird is this?</span>
+            <span class="hint"><span class="closed">Reveal</span><span class="opened">Hide</span></span>
+          </summary>
+          <div class="back">
+            <p class="divider">Answer</p>
+            <p class="a">Blackbird</p>
+            <fieldset class="rate">
+              <legend>How well did you know it?</legend>
+              <input type="radio" name="rate" id="rate-again" aria-describedby="said-again">
+              <input type="radio" name="rate" id="rate-hard" aria-describedby="said-hard">
+              <input type="radio" name="rate" id="rate-good" aria-describedby="said-good">
+              <input type="radio" name="rate" id="rate-easy" aria-describedby="said-easy">
+              <div class="buttons">
+                <label for="rate-again" class="again"><b>Again</b><span>10 min</span></label>
+                <label for="rate-hard" class="hard"><b>Hard</b><span>15 min</span></label>
+                <label for="rate-good" class="good"><b>Good</b><span>2 d</span></label>
+                <label for="rate-easy" class="easy"><b>Easy</b><span>8 d</span></label>
+              </div>
+              <div class="said">
+                <p class="said-none">Tap one of the four to see when the card comes back.</p>
+                <p id="said-again">You’ll see the blackbird again in <b>10 minutes</b>.</p>
+                <p id="said-hard">That was close. It’s back in <b>15 minutes</b>.</p>
+                <p id="said-good">Got it. The card comes back in <b>2 days</b>.</p>
+                <p id="said-easy">Too easy. You’ll see this card again in <b>8 days</b>.</p>
+              </div>
+            </fieldset>
+          </div>
+        </details>
+      </div>
+      <div class="phone right"><img src="img/answer_en.jpg" width="640" height="1391" alt=""></div>
+    </div>
+  </div>
+</div>
+
+<section id="ablauf" class="steps">
+  <div class="wrap">
+    <div class="head">
+      <h2>How Rill works</h2>
+      <p>Every day, Rill puts together the cards that are due.</p>
+    </div>
+    <ol class="shots" tabindex="0" aria-label="Studying in three steps">
+      <li>
+        <div class="phone"><img src="img/today_en.jpg" width="640" height="1391" loading="lazy" alt="The Today screen with the daily goal and the number of new and due cards"></div>
+        <h3><span>1</span>Today</h3>
+        <p>See what’s due today.</p>
+      </li>
+      <li>
+        <div class="phone"><img src="img/question_en.jpg" width="640" height="1391" loading="lazy" alt="Flashcard with a photo of a squirrel, asking what the animal is called in German"></div>
+        <h3><span>2</span>Recall</h3>
+        <p>Do you know the answer?</p>
+      </li>
+      <li>
+        <div class="phone"><img src="img/answer_en.jpg" width="640" height="1391" loading="lazy" alt="The same card showing the answer “das Eichhörnchen” and the four buttons Again, Hard, Good and Easy"></div>
+        <h3><span>3</span>Rate</h3>
+        <p>Reveal it and say how well you knew it.</p>
+      </li>
+    </ol>
+    <div class="curve">
+      <div>
+        <h3>Cards you know come up less often</h3>
+        <p>You review difficult cards more often. As you get more confident, the gaps grow.</p>
+      </div>
+      <figure>
+        <svg viewBox="0 0 100 50" preserveAspectRatio="none" role="img" aria-label="Curve: without reviews, memory fades quickly. Each review brings it back, and the gaps get longer.">
+          <path class="lost" d="M0,5 C10,30 30,42 100,46"/>
+          <path class="saw" d="M0,5 Q6,18 17,22 L17,5 Q26,16 39,20 L39,5 Q50,14 66,18 L66,5 Q80,12 100,16"/>
+          <path class="dots" d="M17,5h0 M39,5h0 M66,5h0"/>
+        </svg>
+        <ol class="gaps" aria-label="Gaps between reviews"><li>2 days</li><li>10 days</li><li>6 weeks</li><li>5 months</li></ol>
+        <figcaption><span>With reviews</span><span>Without</span><em>Example for a card you know every time</em></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="karten">
+  <div class="wrap">
+    <div class="head">
+      <h2>What do you want to learn?</h2>
+      <p>Spanish, planets or chemistry? Try these three cards.</p>
+    </div>
+    <div class="kinds">
+      <div class="flash sound">
+        <audio controls preload="metadata" src="audio/casa.m4a" aria-label="Recording: a Spanish word"><a href="audio/casa.m4a">Listen to the recording</a></audio>
+        <details>
+          <summary><span class="q">What does this Spanish word mean?</span><span class="hint"><span class="closed">Reveal</span><span class="opened">Hide</span></span></summary>
+          <div class="back"><p class="divider">Answer</p><p class="a"><span lang="es">casa</span>, house</p></div>
+        </details>
+      </div>
+      <details class="flash wide">
+        <summary><img src="img/planets_en.jpg" width="1000" height="750" loading="lazy" alt="Montage of the planets of the solar system. Six are labelled: Mercury, Venus, Earth, Mars, Jupiter and Saturn."><span class="q">Which planet is the largest?</span><span class="hint"><span class="closed">Reveal</span><span class="opened">Hide</span></span></summary>
+        <div class="back"><p class="divider">Answer</p><p class="a">Jupiter</p></div>
+      </details>
+      <details class="flash text">
+        <summary><span class="q">Water is made of […] and oxygen.</span><span class="hint"><span class="closed">Reveal</span><span class="opened">Hide</span></span></summary>
+        <div class="back"><p class="divider">Answer</p><p class="a full">Water is made of <mark>hydrogen</mark> and oxygen.</p></div>
+      </details>
+    </div>
+    <ul class="chips" aria-label="Card types in Rill">
+      <li>Text</li><li>Pictures</li><li>Sound</li><li>Video</li><li>Fill in the blank</li><li>Both directions</li><li>Hide part of a picture</li><li>Formulas</li>
+    </ul>
+  </div>
+</section>
+
+<section id="funktionen">
+  <div class="wrap">
+    <div class="head">
+      <h2>What else Rill can do</h2>
+    </div>
+    <div class="bento">
+      <article class="tile wide">
+        <div>
+          <h3>Everything in its place</h3>
+          <p>Sort your cards into decks and subdecks. Tags and search help you find any of them again.</p>
+        </div>
+        <img src="img/decks_en.jpg" width="720" height="1150" loading="lazy" alt="The deck list in Rill with decks and subdecks">
+      </article>
+      <article class="tile lime">
+        <h3>Free.</h3>
+        <p>No ads and no in-app purchases.</p>
+      </article>
+      <article class="tile">
+        <h3>How much do you remember?</h3>
+        <p>See how much you remember and which cards give you trouble.</p>
+        <img src="img/stats_en.jpg" width="720" height="1150" loading="lazy" alt="Statistics in Rill: 90.8 percent of reviews in the last 30 days stuck">
+      </article>
+      <article class="tile">
+        <h3>On your home screen</h3>
+        <p>Three widgets: a card to reveal, the cards due today and your daily goal.</p>
+        <div class="art"><div class="home" aria-hidden="true"><div><small>Rill</small><b>What bird is this?</b><em>Reveal</em></div><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+      </article>
+      <article class="tile">
+        <h3>Day by day</h3>
+        <p>Earn XP, level up and keep your streak going. If you like, Rill reminds you once a day.</p>
+        <img src="img/level_en.jpg" width="720" height="1300" loading="lazy" alt="The level journey in Rill: level 17 and the next steps">
+      </article>
+      <article class="tile half">
+        <h3>Already using Anki?</h3>
+        <p>Bring your decks along. Rill reads Anki files, including pictures, sound and study progress.</p>
+        <div class="art"><div class="files" aria-hidden="true"><span>.apkg</span><span>.colpkg</span><span>.csv</span><i>→</i><img src="img/icon.png" width="52" height="52" alt=""></div></div>
+      </article>
+      <article class="tile half">
+        <h3>Your cards stay with you</h3>
+        <p>Rill works offline and without an account. Your cards, media and progress are stored only on your device.</p>
+        <div class="art"><div class="struck" aria-hidden="true"><span>Email</span><span>Password</span><span>Sign-up</span></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="bald">
+  <div class="wrap">
+    <div class="head">
+      <h2>Coming soon</h2>
+      <p>Two areas are still locked in the app.</p>
+    </div>
+    <div class="soons">
+      <article class="soon">
+        <img src="img/soon_arena.jpg" width="240" height="380" loading="lazy" alt="">
+        <span class="tag"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M7 10V8a5 5 0 0 1 10 0v2h1a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2zm2 0h6V8a3 3 0 0 0-6 0z"/></svg>Soon</span>
+        <h3>Arena</h3>
+        <p>Compete with friends and beat bosses together.</p>
+      </article>
+      <article class="soon">
+        <img src="img/soon_bazaar.jpg" width="240" height="380" loading="lazy" alt="">
+        <span class="tag"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M7 10V8a5 5 0 0 1 10 0v2h1a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2zm2 0h6V8a3 3 0 0 0-6 0z"/></svg>Soon</span>
+        <h3>Bazaar</h3>
+        <p>Find ready-made decks and share your own.</p>
+      </article>
+    </div>
+    <p class="after">There’s no date yet.</p>
+  </div>
+</section>
+
+<section id="hilfe">
+  <div class="wrap">
+    <div class="head">
+      <h2>Help and FAQs</h2>
+    </div>
+    <div class="faq">
+      <details id="start">
+        <summary>How do I get started?</summary>
+        <p>When you first open Rill, a short tutorial shows you how it works. You can start right away with the sample deck.</p>
+        <p>Later you’ll find the tutorial in your profile under “Support &amp; about” as “Watch the tutorial”. The app is available in English and German.</p>
+      </details>
+      <details id="antworten">
+        <summary>What do Again, Hard, Good and Easy mean?</summary>
+        <p><b>Again:</b> You didn’t know the answer.<br><b>Hard:</b> You knew it, but it took a while.<br><b>Good:</b> You knew it.<br><b>Easy:</b> You knew it straight away.</p>
+        <p>Rill uses your rating to work out when you’ll see the card again.</p>
+      </details>
+      <details id="anki">
+        <summary>How do I import my Anki decks?</summary>
+        <p>Export your deck from Anki as an APKG file, or your whole collection as a COLPKG file. To keep your pictures, sound and study progress, include media and scheduling information in the export.</p>
+        <p>In Rill, tap the plus under “Decks” and choose “Import Anki or text”. CSV and text files work too. Rill doesn’t sync with AnkiWeb.</p>
+      </details>
+      <details id="sichern">
+        <summary>How do I back up my cards?</summary>
+        <p>In your profile, “Export” creates a JSON file with your card text and study progress. Pictures, sound and video aren’t included, so keep those separately.</p>
+      </details>
+      <details id="geraete">
+        <summary>Can I study on more than one device?</summary>
+        <p>You can use Rill on several devices, but your cards and progress don’t sync between them.</p>
+      </details>
+      <details id="widgets">
+        <summary>How do I add a widget to my home screen?</summary>
+        <p><b>iPhone:</b> Touch and hold an empty spot on the home screen, tap “Edit”, then “Add Widget”, and search for Rill.</p>
+        <p><b>Android:</b> Open your profile in Rill, tap “Widgets” and choose the widget you want.</p>
+      </details>
+      <details id="preis">
+        <summary>What does Rill cost? Do I need an account?</summary>
+        <p>Rill is free, with no ads and no in-app purchases. You don’t need an account, and you can study without an internet connection.</p>
+      </details>
+      <details id="kontakt">
+        <summary>How do I reach support?</summary>
+        <p>Email <a href="mailto:support@rill.study">support@rill.study</a>. If something isn’t working, a short description, your device and the app version help.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>What was that bird called again?</h2>
+    <details class="flash">
+      <summary>
+        <img src="img/blackbird.jpg" width="900" height="664" loading="lazy" alt="The bird from the top of the page">
+        <span class="hint"><span class="closed">Reveal</span><span class="opened">Hide</span></span>
+      </summary>
+      <div class="back"><p class="divider">Answer</p><p class="a">Blackbird<small>And that’s how Rill works.</small></p></div>
+    </details>
+    <p class="note">Rill is coming soon to the App Store and Google Play.</p>
+  </div>
+</section>
+
+</main>
+<footer><div class="wrap"><nav aria-label="Legal"><a href="imprint_en.html">Imprint</a><a href="terms_en.html">Terms of use</a><a href="privacy_en.html">Privacy</a></nav><p>Squirrel and blackbird photos: Romzig, CC0. Planets: NASA/JPL. Recording of “casa”: Andrés Samael Cortina Ramírez, CC0.</p><p>Typefaces: Fraunces, Schibsted Grotesk and Spline Sans Mono, all under the SIL Open Font License.</p></div></footer>
+</body>
+</html>

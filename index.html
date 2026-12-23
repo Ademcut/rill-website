@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rill: Karteikarten-App für iPhone und Android</title>
+<meta name="description" content="Rill ist eine Karteikarten-App für iPhone und Android. Sie zeigt dir jede Karte wieder, bevor du sie vergisst. Kostenlos, offline und ohne Konto.">
+<meta name="theme-color" content="#0c110e">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="preload" href="fonts/Fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/SchibstedGrotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="canonical" href="https://rill.study/">
+<link rel="alternate" hreflang="de" href="https://rill.study/">
+<link rel="alternate" hreflang="en" href="https://rill.study/index_en.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rill.study/">
+<meta property="og:title" content="Rill: Karteikarten-App für iPhone und Android">
+<meta property="og:description" content="Rill ist eine Karteikarten-App für iPhone und Android. Sie zeigt dir jede Karte wieder, bevor du sie vergisst. Kostenlos, offline und ohne Konto.">
+<meta property="og:image" content="https://rill.study/img/icon-1024.png">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt</a>
+<header class="nav"><div class="bar"><a class="mark" href="index.html">Rill</a><nav aria-label="Menü"><a href="#ablauf">So geht’s</a><a href="#karten">Kartenarten</a><a href="#funktionen">Funktionen</a><a href="#hilfe">Hilfe</a></nav><a class="lang" href="index_en.html" hreflang="en" lang="en" title="English">EN</a></div></header>
+<main id="inhalt">
+<div class="hero">
+  <div class="wrap">
+    <p class="pill">Bald für iPhone und Android</p>
+    <h1>Lernen, das <mark>hängen bleibt.</mark></h1>
+    <p class="lead">Rill ist eine Karteikarten-App für iPhone und Android. Sie zeigt dir jede Karte wieder, bevor du sie vergisst.</p>
+    
+    <ul class="facts"><li>Kostenlos</li><li>Offline</li><li>Ohne Konto</li></ul>
+    <div class="stage">
+      <div class="phone left"><img src="img/today_de.jpg" width="640" height="1391" alt=""></div>
+      <div class="demo">
+        <p class="label">Probier’s aus ↓</p>
+        <details class="flash">
+          <summary>
+            <img src="img/blackbird.jpg" width="900" height="664" alt="Schwarzer Singvogel mit gelbem Schnabel auf einem grünen Zaun">
+            <span class="q">Welcher Vogel ist das?</span>
+            <span class="hint"><span class="closed">Aufdecken</span><span class="opened">Zudecken</span></span>
+          </summary>
+          <div class="back">
+            <p class="divider">Antwort</p>
+            <p class="a">Amsel</p>
+            <fieldset class="rate">
+              <legend>Wie gut wusstest du’s?</legend>
+              <input type="radio" name="rate" id="rate-again" aria-describedby="said-again">
+              <input type="radio" name="rate" id="rate-hard" aria-describedby="said-hard">
+              <input type="radio" name="rate" id="rate-good" aria-describedby="said-good">
+              <input type="radio" name="rate" id="rate-easy" aria-describedby="said-easy">
+              <div class="buttons">
+                <label for="rate-again" class="again"><b>Nochmal</b><span>10 min</span></label>
+                <label for="rate-hard" class="hard"><b>Schwer</b><span>15 min</span></label>
+                <label for="rate-good" class="good"><b>Gut</b><span>2 T</span></label>
+                <label for="rate-easy" class="easy"><b>Einfach</b><span>8 T</span></label>
+              </div>
+              <div class="said">
+                <p class="said-none">Tipp auf eine der vier und sieh, wann die Karte wiederkommt.</p>
+                <p id="said-again">In <b>10 Minuten</b> siehst du die Amsel wieder.</p>
+                <p id="said-hard">Gerade noch gewusst. In <b>15 Minuten</b> ist sie wieder dran.</p>
+                <p id="said-good">Gewusst. In <b>2 Tagen</b> kommt die Karte wieder.</p>
+                <p id="said-easy">Das saß. Die Karte kommt erst in <b>8 Tagen</b> wieder.</p>
+              </div>
+            </fieldset>
+          </div>
+        </details>
+      </div>
+      <div class="phone right"><img src="img/answer_de.jpg" width="640" height="1391" alt=""></div>
+    </div>
+  </div>
+</div>
+
+<section id="ablauf" class="steps">
+  <div class="wrap">
+    <div class="head">
+      <h2>So lernst du mit Rill</h2>
+      <p>Rill stellt dir jeden Tag die Karten zusammen, die dran sind.</p>
+    </div>
+    <ol class="shots" tabindex="0" aria-label="Lernen in drei Schritten">
+      <li>
+        <div class="phone"><img src="img/today_de.jpg" width="640" height="1391" loading="lazy" alt="Startbildschirm „Heute“ mit Tagesziel und der Zahl neuer und fälliger Karten"></div>
+        <h3><span>1</span>Heute</h3>
+        <p>Schau, was heute dran ist.</p>
+      </li>
+      <li>
+        <div class="phone"><img src="img/question_de.jpg" width="640" height="1391" loading="lazy" alt="Lernkarte mit dem Foto eines Eichhörnchens und der Frage, wie das Tier auf Englisch heißt"></div>
+        <h3><span>2</span>Überlegen</h3>
+        <p>Weißt du die Antwort?</p>
+      </li>
+      <li>
+        <div class="phone"><img src="img/answer_de.jpg" width="640" height="1391" loading="lazy" alt="Dieselbe Karte mit der Antwort „squirrel“ und den vier Knöpfen Nochmal, Schwer, Gut und Einfach"></div>
+        <h3><span>3</span>Bewerten</h3>
+        <p>Deck auf und sag, wie gut du’s wusstest.</p>
+      </li>
+    </ol>
+    <div class="curve">
+      <div>
+        <h3>Was sitzt, kommt seltener dran</h3>
+        <p>Was dir schwerfällt, wiederholst du öfter. Je sicherer du wirst, desto länger werden die Pausen.</p>
+      </div>
+      <figure>
+        <svg viewBox="0 0 100 50" preserveAspectRatio="none" role="img" aria-label="Kurve: Ohne Wiederholen fällt die Erinnerung schnell ab. Jede Wiederholung holt sie zurück, und die Abstände werden länger.">
+          <path class="lost" d="M0,5 C10,30 30,42 100,46"/>
+          <path class="saw" d="M0,5 Q6,18 17,22 L17,5 Q26,16 39,20 L39,5 Q50,14 66,18 L66,5 Q80,12 100,16"/>
+          <path class="dots" d="M17,5h0 M39,5h0 M66,5h0"/>
+        </svg>
+        <ol class="gaps" aria-label="Abstände zwischen den Wiederholungen"><li>2 Tage</li><li>10 Tage</li><li>6 Wochen</li><li>5 Monate</li></ol>
+        <figcaption><span>Mit Wiederholungen</span><span>Ohne</span><em>Beispiel für eine Karte, die du jedes Mal weißt</em></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="karten">
+  <div class="wrap">
+    <div class="head">
+      <h2>Was willst du lernen?</h2>
+      <p>Spanisch, Planeten oder Chemie? Probier die drei Karten aus.</p>
+    </div>
+    <div class="kinds">
+      <div class="flash sound">
+        <audio controls preload="metadata" src="audio/casa.m4a" aria-label="Tonaufnahme: ein spanisches Wort"><a href="audio/casa.m4a">Tonaufnahme anhören</a></audio>
+        <details>
+          <summary><span class="q">Was bedeutet dieses spanische Wort?</span><span class="hint"><span class="closed">Aufdecken</span><span class="opened">Zudecken</span></span></summary>
+          <div class="back"><p class="divider">Antwort</p><p class="a"><span lang="es">casa</span>, das Haus</p></div>
+        </details>
+      </div>
+      <details class="flash wide">
+        <summary><img src="img/planets_de.jpg" width="1000" height="750" loading="lazy" alt="Bildmontage der Planeten des Sonnensystems. Sechs sind beschriftet: Merkur, Venus, Erde, Mars, Jupiter und Saturn."><span class="q">Welcher Planet ist der größte?</span><span class="hint"><span class="closed">Aufdecken</span><span class="opened">Zudecken</span></span></summary>
+        <div class="back"><p class="divider">Antwort</p><p class="a">Jupiter</p></div>
+      </details>
+      <details class="flash text">
+        <summary><span class="q">Wasser besteht aus […] und Sauerstoff.</span><span class="hint"><span class="closed">Aufdecken</span><span class="opened">Zudecken</span></span></summary>
+        <div class="back"><p class="divider">Antwort</p><p class="a full">Wasser besteht aus <mark>Wasserstoff</mark> und Sauerstoff.</p></div>
+      </details>
+    </div>
+    <ul class="chips" aria-label="Kartenarten in Rill">
+      <li>Text</li><li>Bild</li><li>Ton</li><li>Video</li><li>Lückentext</li><li>Beide Richtungen</li><li>Bild abdecken</li><li>Formeln</li>
+    </ul>
+  </div>
+</section>
+
+<section id="funktionen">
+  <div class="wrap">
+    <div class="head">
+      <h2>Was Rill sonst noch kann</h2>
+    </div>
+    <div class="bento">
+      <article class="tile wide">
+        <div>
+          <h3>Alles an seinem Platz</h3>
+          <p>Ordne deine Karten in Decks und Unterdecks. Mit Tags und der Suche findest du jede wieder.</p>
+        </div>
+        <img src="img/decks_de.jpg" width="720" height="1150" loading="lazy" alt="Deckliste in Rill mit Decks und Unterdecks">
+      </article>
+      <article class="tile lime">
+        <h3>Kostenlos.</h3>
+        <p>Ohne Werbung und ohne Käufe in der App.</p>
+      </article>
+      <article class="tile">
+        <h3>Was bleibt hängen?</h3>
+        <p>Sieh, wie viel du behältst und welche Karten dir schwerfallen.</p>
+        <img src="img/stats_de.jpg" width="720" height="1150" loading="lazy" alt="Statistik in Rill: 90,8 Prozent der Wiederholungen der letzten 30 Tage saßen">
+      </article>
+      <article class="tile">
+        <h3>Auf dem Homescreen</h3>
+        <p>Drei Widgets: eine Karte zum Aufdecken, die fälligen Karten und dein Tagesziel.</p>
+        <div class="art"><div class="home" aria-hidden="true"><div><small>Rill</small><b>Welcher Vogel ist das?</b><em>Aufdecken</em></div><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+      </article>
+      <article class="tile">
+        <h3>Tag für Tag</h3>
+        <p>Sammle XP, steig im Level auf und halte deinen Streak. Wenn du willst, erinnert dich Rill einmal am Tag.</p>
+        <img src="img/level_de.jpg" width="720" height="1300" loading="lazy" alt="Level-Reise in Rill: Level 17 und die nächsten Stufen">
+      </article>
+      <article class="tile half">
+        <h3>Du lernst schon mit Anki?</h3>
+        <p>Nimm deine Decks mit. Rill liest Anki-Dateien samt Bildern, Ton und Lernstand.</p>
+        <div class="art"><div class="files" aria-hidden="true"><span>.apkg</span><span>.colpkg</span><span>.csv</span><i>→</i><img src="img/icon.png" width="52" height="52" alt=""></div></div>
+      </article>
+      <article class="tile half">
+        <h3>Deine Karten bleiben bei dir</h3>
+        <p>Rill läuft offline und ohne Konto. Karten, Medien und Lernstand liegen nur auf deinem Gerät.</p>
+        <div class="art"><div class="struck" aria-hidden="true"><span>E-Mail</span><span>Passwort</span><span>Anmeldung</span></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="bald">
+  <div class="wrap">
+    <div class="head">
+      <h2>Bald verfügbar</h2>
+      <p>Zwei Bereiche sind in der App noch gesperrt.</p>
+    </div>
+    <div class="soons">
+      <article class="soon">
+        <img src="img/soon_arena.jpg" width="240" height="380" loading="lazy" alt="">
+        <span class="tag"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M7 10V8a5 5 0 0 1 10 0v2h1a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2zm2 0h6V8a3 3 0 0 0-6 0z"/></svg>Bald</span>
+        <h3>Arena</h3>
+        <p>Gegen Freunde antreten und gemeinsam Bosse besiegen.</p>
+      </article>
+      <article class="soon">
+        <img src="img/soon_bazaar.jpg" width="240" height="380" loading="lazy" alt="">
+        <span class="tag"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M7 10V8a5 5 0 0 1 10 0v2h1a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2zm2 0h6V8a3 3 0 0 0-6 0z"/></svg>Bald</span>
+        <h3>Basar</h3>
+        <p>Fertige Decks finden und eigene teilen.</p>
+      </article>
+    </div>
+    <p class="after">Einen Termin gibt es noch nicht.</p>
+  </div>
+</section>
+
+<section id="hilfe">
+  <div class="wrap">
+    <div class="head">
+      <h2>Hilfe und häufige Fragen</h2>
+    </div>
+    <div class="faq">
+      <details id="start">
+        <summary>Wie fange ich an?</summary>
+        <p>Beim ersten Start zeigt dir ein kurzes Tutorial, wie Rill funktioniert. Mit dem Beispieldeck kannst du gleich loslegen.</p>
+        <p>Das Tutorial findest du später im Profil unter „Support &amp; Über“ als „Tutorial ansehen“. Die App gibt es auf Deutsch und Englisch.</p>
+      </details>
+      <details id="antworten">
+        <summary>Was bedeuten Nochmal, Schwer, Gut und Einfach?</summary>
+        <p><b>Nochmal:</b> Du wusstest die Antwort nicht.<br><b>Schwer:</b> Du wusstest sie, musstest aber lange überlegen.<br><b>Gut:</b> Du wusstest sie.<br><b>Einfach:</b> Die Antwort war sofort da.</p>
+        <p>Daraus berechnet Rill, wann du die Karte wiedersiehst.</p>
+      </details>
+      <details id="anki">
+        <summary>Wie importiere ich meine Anki-Decks?</summary>
+        <p>Exportiere dein Deck in Anki als APKG-Datei oder die ganze Sammlung als COLPKG-Datei. Wenn du Bilder, Ton und deinen Lernstand behalten willst, wähl beim Export Medien und Lernplanung mit aus.</p>
+        <p>In Rill tippst du unter „Decks“ auf das Plus und wählst „Anki oder Text importieren“. CSV- und Textdateien gehen auch. Einen Abgleich mit AnkiWeb gibt es nicht.</p>
+      </details>
+      <details id="sichern">
+        <summary>Wie sichere ich meine Karten?</summary>
+        <p>Im Profil erstellst du mit „Exportieren“ eine JSON-Datei mit deinen Kartentexten und deinem Lernstand. Bilder, Ton und Videos sind nicht enthalten. Heb sie deshalb zusätzlich auf.</p>
+      </details>
+      <details id="geraete">
+        <summary>Kann ich auf mehreren Geräten lernen?</summary>
+        <p>Du kannst Rill auf mehreren Geräten nutzen. Karten und Lernstand werden aber nicht zwischen den Geräten abgeglichen.</p>
+      </details>
+      <details id="widgets">
+        <summary>Wie kommt ein Widget auf den Homescreen?</summary>
+        <p><b>iPhone:</b> Halte eine freie Stelle auf dem Homescreen gedrückt, tippe auf „Bearbeiten“, dann auf „Widget hinzufügen“ und such nach Rill.</p>
+        <p><b>Android:</b> Öffne in Rill dein Profil, tippe auf „Widgets“ und wähl das Widget aus.</p>
+      </details>
+      <details id="preis">
+        <summary>Was kostet Rill? Brauche ich ein Konto?</summary>
+        <p>Rill ist kostenlos, ohne Werbung und ohne Käufe in der App. Ein Konto brauchst du nicht, und lernen kannst du auch ohne Internet.</p>
+      </details>
+      <details id="kontakt">
+        <summary>Wie erreiche ich den Support?</summary>
+        <p>Schreib an <a href="mailto:support@rill.study">support@rill.study</a>. Wenn etwas nicht funktioniert, helfen eine kurze Beschreibung, dein Gerät und die Version der App.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>Wie hieß der Vogel noch mal?</h2>
+    <details class="flash">
+      <summary>
+        <img src="img/blackbird.jpg" width="900" height="664" loading="lazy" alt="Der Vogel von oben auf der Seite">
+        <span class="hint"><span class="closed">Aufdecken</span><span class="opened">Zudecken</span></span>
+      </summary>
+      <div class="back"><p class="divider">Antwort</p><p class="a">Amsel<small>Genau so funktioniert Rill.</small></p></div>
+    </details>
+    <p class="note">Rill erscheint bald im App Store und bei Google Play.</p>
+  </div>
+</section>
+
+</main>
+<footer><div class="wrap"><nav aria-label="Rechtliches"><a href="imprint_de.html">Impressum</a><a href="terms_de.html">Nutzungsbedingungen</a><a href="privacy_de.html">Datenschutz</a></nav><p>Fotos von Eichhörnchen und Amsel: Romzig, CC0. Planeten: NASA/JPL. Tonaufnahme „casa“: Andrés Samael Cortina Ramírez, CC0.</p><p>Schriften: Fraunces, Schibsted Grotesk und Spline Sans Mono, alle unter der SIL Open Font License.</p></div></footer>
+</body>
+</html>
